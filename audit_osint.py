@@ -7,7 +7,6 @@ from PIL import Image
 
 folder = Path("aset_dummy")
 
-# Pola indikator kebocoran internal yang dicari
 POLA_BOCOR = re.compile(
     r"(admin_budi|rina_devops|10\.\d+\.\d+\.\d+|C:\\[^\s]+|[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}|-6\.\d+,\s*107\.\d+|/backup_db/)"
 )
